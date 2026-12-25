@@ -1,0 +1,46 @@
+# Leuchtfeuer Community
+
+Offene Community-Plattform fuer Gleichgesinnte rund um:
+
+- **3D-Druck & Making**: praktische Guides, Druckprofile, Design-Ideen
+- **AI & Automatisierung**: Agenten, Workflows, lokale Tools, Open Source
+- **Leuchtfeuer**: Erklaervideos zu Energie, Natur und Alltag
+
+Ziel: eine **eigene, dauerhafte Plattform** aufzubauen, auf der Mitglieder sich helfen,
+Wissen teilen, gemeinsame Projekte starten und das Projekt durch Transparenz und
+Unterstuetzung tragen koennen.
+
+## Bausteine
+
+- **Community-Hub**: Discord-Server als Wissens- und Hilfs-Hub (Threads/Foren, Showcase, Updates)
+- **Broadcast**: Telegram-Kanal fuer Neuigkeiten und neue Videos (nur Opt-in)
+- **Bruecke**: Matrix als offener, datensouveraener Spiegel
+- **Open Source**: oeffentliche Repos, Issues und Diskussionen fuer nachvollziehbare Entwicklung
+- **AI-Assistent**: LangBot-basierter Hilfe-Bot, nur auf Anfrage (`@mention`/Hilfe-Kanal),
+  mit Human-Eskalation und ohne Schreibzugriff auf interne Systeme
+- **Content-Flywheel**: Videos und Guides erzeugen Reichweite, die Community erzeugt
+  Feedback und neue Inhalte
+
+## Grundsaetze
+
+- Keine unaufgeforderten DMs, kein Cold-Outreach, kein Spam.
+- Datenschutz ernst nehmen: keine personenbezogenen Daten an Trainings-APIs,
+  Opt-in fuer jeden Broadcast, Loeschfristen dokumentieren.
+- KI-Assistenz wird transparent gekennzeichnet; bei Preisen, Vertraegen und
+  heiklen Themen entscheidet ein Mensch.
+- Offene Regeln, offene Finanzen, offene Roadmap.
+
+## Status
+
+- Strategie/Blueprint vorhanden (intern)
+- LangBot-Repo lokal geklont und bereit fuer Phase A
+- Naechster Schritt: Discord/Telegram-Testserver + Bot-Tokens (Login/2FA noetig),
+  danach lokale Phase-A-Instanz und erste Wissensbasis
+
+## Mitmachen
+
+- Issues mit `good first issue` oder `help wanted`
+- Guides, FAQ-Antworten, Moderation, Design, Code oder Content beitragen
+- Vorschlaege ueber GitHub Discussions/Issues
+
+Details: [PLAN.md](PLAN.md) und [CONTRIBUTING.md](CONTRIBUTING.md).
