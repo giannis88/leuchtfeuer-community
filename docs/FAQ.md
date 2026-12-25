@@ -49,7 +49,7 @@ Trocken und luftgeschuetzt, mit Trockenmittel. Feuchtes PLA/PETG fuehrt zu Blase
 ## AI und Automatisierung
 
 **Was macht der Community-Bot?**
-Er beantwortet Fragen aus unserer oeffentlichen Wissensbasis, verweist auf Guides und eskaliert heikle Faelle an Menschen. Er loest keine Bestellungen, Preise oder Vertraege autonom aus.
+Er beantwortet Fragen aus unserer oeffentlichen Wissensbasis, verweist auf Guides und eskaliert heikle Faelle an Menschen. Er loest keine Bestellungen, Preise oder Vertraege autonom aus. Teste ihn auf Deutsch: https://t.me/LeuchtfeuerCommunityBot
 
 **Darf ich sensible Daten in den Bot schreiben?**
 Nein. Keine Passwoerter, Tokens, Adressen, Bestell- oder Zahlungsdaten. Fuer private Themen nutzen wir lokale Verarbeitung; oeffentliche FAQ-Kanaele bleiben anonym.

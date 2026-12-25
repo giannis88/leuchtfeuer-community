@@ -36,7 +36,9 @@ Unterstuetzung tragen koennen.
   Hilfe 3D-Druck, AI-Automatisierung, Updates, Mitmachen)
 - Dauerhafte Einladung: https://discord.gg/GdrUZdpCje
 - LangBot lokal eingerichtet (Dashboard `127.0.0.1:5300`) mit FreeLLMAPI-Anbindung
-  (`auto`) und Wissensbasis `Leuchtfeuer Community FAQ`
+  (`auto`) und Wissensbasis `Leuchtfeuer Community FAQ` (4 Dokumente, Volltextsuche)
+- Telegram-Bot live: [@LeuchtfeuerCommunityBot](https://t.me/LeuchtfeuerCommunityBot)
+  (RAG-Wissensbasis, antwortet auf Deutsch)
 - Plan/FAQ/Contributing in diesem Repo
 
 ## Mitmachen
