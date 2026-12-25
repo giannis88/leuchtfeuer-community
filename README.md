@@ -44,7 +44,7 @@ Unterstuetzung tragen koennen.
 - Plan/FAQ/Contributing in diesem Repo
 - **RSI Live Digest**: automatisch erzeugter Fortschrittsbericht mit echten Loop-Metriken
   ([docs/RSI_LIVE.md](docs/RSI_LIVE.md), [docs/rsi_live.json](docs/rsi_live.json))
-- **System & Anbindung**: [docs/RSI.md](docs/RSI.md) · **Wachstumsplan**: [docs/COMMUNITY_GROWTH.md](docs/COMMUNITY_GROWTH.md)
+- **System & Anbindung**: [docs/RSI.md](docs/RSI.md) · **Systemuebersicht**: [docs/SYSTEMS.md](docs/SYSTEMS.md) · **Wachstumsplan**: [docs/COMMUNITY_GROWTH.md](docs/COMMUNITY_GROWTH.md)
 
 ## Mitmachen
 
