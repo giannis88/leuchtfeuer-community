@@ -39,6 +39,8 @@ Unterstuetzung tragen koennen.
   (`auto`) und Wissensbasis `Leuchtfeuer Community FAQ` (4 Dokumente, Volltextsuche)
 - Telegram-Bot live: [@LeuchtfeuerCommunityBot](https://t.me/LeuchtfeuerCommunityBot)
   (RAG-Wissensbasis, antwortet auf Deutsch)
+- Discord-Bot **Leuchtfeuer Community Bot** live im Server (antwortet auf @mention,
+  RAG-Wissensbasis, getestet in `#willkommen`)
 - Plan/FAQ/Contributing in diesem Repo
 
 ## Mitmachen
