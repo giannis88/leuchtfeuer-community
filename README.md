@@ -32,10 +32,12 @@ Unterstuetzung tragen koennen.
 
 ## Status
 
-- Strategie/Blueprint vorhanden (intern)
-- LangBot-Repo lokal geklont und bereit fuer Phase A
-- Naechster Schritt: Discord/Telegram-Testserver + Bot-Tokens (Login/2FA noetig),
-  danach lokale Phase-A-Instanz und erste Wissensbasis
+- Discord-Server **Leuchtfeuer Community** angelegt (Kanaele fuer Willkommen, Showcase,
+  Hilfe 3D-Druck, AI-Automatisierung, Updates, Mitmachen)
+- Dauerhafte Einladung: https://discord.gg/GdrUZdpCje
+- LangBot lokal eingerichtet (Dashboard `127.0.0.1:5300`) mit FreeLLMAPI-Anbindung
+  (`auto`) und Wissensbasis `Leuchtfeuer Community FAQ`
+- Plan/FAQ/Contributing in diesem Repo
 
 ## Mitmachen
 
