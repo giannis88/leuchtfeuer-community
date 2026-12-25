@@ -11,10 +11,10 @@ Eine Plattform mit Gleichgesinnten aufbauen, die drei Dinge verbindet:
 ## Phase 1 (Woche 1): Fundament lokal
 
 - [x] LangBot-Quellcode lokal verfuegbar machen
-- [ ] Lokale LangBot-Instanz starten (Dashboard `127.0.0.1:5300`)
-- [ ] Provider anbinden: lokales Strata (`:8080`) fuer sensible/private Themen,
-      FreeLLMAPI (`:3001`) nur fuer oeffentliche FAQ, Paid nur als gedeckelter Fallback
+- [x] Lokale LangBot-Instanz starten (Dashboard `127.0.0.1:5300`)
+- [x] Provider anbinden: FreeLLMAPI (`:3001`) fuer oeffentliche FAQ; Paid nur als gedeckelter Fallback
 - [ ] 20-30 FAQ-/Guide-Eintraege aus vorhandenen Inhalten in die Knowledge Base
+      (aktuell 4 Dokumente; RSI-Digest/Wachstumsleitfaden als naechste Kandidaten)
 - [ ] Moderations- und Datenschutz-Guardrails konfigurieren:
       - Bot antwortet nur auf `@mention` oder im Hilfe-Kanal
       - keine Write-/Shell-/Filesystem-Tools im oeffentlichen Bot
@@ -27,16 +27,16 @@ vom Kontoinhaber bestaetigt werden.
 
 ## Phase 2 (Woche 2): Kanaele live
 
-- [ ] Discord-Hub mit klaren Kanaelen: `#willkommen`, `#showcase`, `#hilfe-3d-druck`,
+- [x] Discord-Hub mit klaren Kanaelen: `#willkommen`, `#showcase`, `#hilfe-3d-druck`,
       `#ai-automatisierung`, `#updates`, `#mitmachen`
-- [ ] Telegram-Broadcast-Kanal (Opt-in) + Diskussionsgruppe
-- [ ] Bot in Staging testen, dann oeffentlich schalten
-- [ ] Contributing-Guide, Code of Conduct, Good-First-Issues veroeffentlichen
+- [x] Telegram-Bot live (`@LeuchtfeuerCommunityBot`, RAG-Wissensbasis)
+- [x] Bot in Staging getestet und oeffentlich geschaltet
+- [x] Contributing-Guide, Code of Conduct, Good-First-Issues veroeffentlicht
 
 ## Phase 3 (Woche 3-4): Wachstum und Inhalte
 
 - [ ] 3 Kurzvideos/Woche ueber Leuchtfeuer, Distribution ueber vorhandenes `verteiler`-Tool
-- [ ] Woechentlicher Community-Digest (Highlights, geloeste Fragen, neue Projekte)
+- [x] Woechentlicher Community-Digest: automatischer [RSI Live Digest](docs/RSI_LIVE.md) + Wachstumsplan [docs/COMMUNITY_GROWTH.md](docs/COMMUNITY_GROWTH.md)
 - [ ] 10-20 echte Maker/Entwickler aus bestehenden Kontakten/Communities einladen
       (nur persoenlich/opt-in, keine Massen-DMs)
 - [ ] Matrix-Spiegel fuer Datensouveraenitaet
@@ -71,7 +71,7 @@ oeffentlich dokumentiert.
 
 ## Sofort naechste Schritte
 
-1. Discord-/Telegram-Konten und Bot-Tokens anlegen (User-Login/2FA)
-2. Lokale LangBot-Instanz starten und Knowledge Base befuellen
-3. Oeffentliches Repo und Contribution-Wege aktivieren
-4. Erste 10 Mitstreiter direkt ansprechen (persoenlich, opt-in)
+1. [x] Discord-/Telegram-Bots live anbinden
+2. [ ] Knowledge Base von 4 auf 20-30 Eintraege ausbauen (FAQ, RSI, Guides)
+3. [x] Oeffentliches Repo und Contribution-Wege aktivieren (Issues/Discussions)
+4. [ ] Erste 10 Mitstreiter direkt ansprechen (persoenlich, opt-in)

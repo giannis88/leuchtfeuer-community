@@ -42,6 +42,9 @@ Unterstuetzung tragen koennen.
 - Discord-Bot **Leuchtfeuer Community Bot** live im Server (antwortet auf @mention,
   RAG-Wissensbasis, getestet in `#willkommen`)
 - Plan/FAQ/Contributing in diesem Repo
+- **RSI Live Digest**: automatisch erzeugter Fortschrittsbericht mit echten Loop-Metriken
+  ([docs/RSI_LIVE.md](docs/RSI_LIVE.md), [docs/rsi_live.json](docs/rsi_live.json))
+- **System & Anbindung**: [docs/RSI.md](docs/RSI.md) · **Wachstumsplan**: [docs/COMMUNITY_GROWTH.md](docs/COMMUNITY_GROWTH.md)
 
 ## Mitmachen
 
@@ -49,4 +52,12 @@ Unterstuetzung tragen koennen.
 - Guides, FAQ-Antworten, Moderation, Design, Code oder Content beitragen
 - Vorschlaege ueber GitHub Discussions/Issues
 
-Details: [PLAN.md](PLAN.md) und [CONTRIBUTING.md](CONTRIBUTING.md).
+## Community -> RSI Loop
+
+Ideen, Bugs und Wuensche aus Discord/Telegram/GitHub werden zu kleinen testbaren
+Backlog-Aufgaben; Freiwillige testen neue Tools/Druckprofile und liefern
+Rueckmeldung, die als Regressionstest oder Guide zurueckfliesst. Der
+woechentliche [RSI Live Digest](docs/RSI_LIVE.md) macht Fortschritt und Engpaesse
+transparent.
+
+Details: [PLAN.md](PLAN.md), [CONTRIBUTING.md](CONTRIBUTING.md), [docs/RSI.md](docs/RSI.md) und [docs/COMMUNITY_GROWTH.md](docs/COMMUNITY_GROWTH.md).

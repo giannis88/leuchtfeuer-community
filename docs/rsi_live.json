@@ -1,0 +1,73 @@
+{
+  "generated_utc": "2026-12-25T14:49:45Z",
+  "sample_rounds": 500,
+  "outcomes": {
+    "reverted": 170,
+    "rejected": 216,
+    "adopted": 114
+  },
+  "adoption_rate_pct": 22.8,
+  "top_failure_categories": [
+    [
+      "preflight_blocked",
+      119
+    ],
+    [
+      "quota",
+      90
+    ],
+    [
+      "ui:pre_send_ui",
+      34
+    ],
+    [
+      "ui:post_send_timeout",
+      23
+    ],
+    [
+      "verify",
+      21
+    ]
+  ],
+  "top_adopted_tasks": [
+    [
+      "shop-auto-29",
+      1
+    ],
+    [
+      "shop-auto-30",
+      1
+    ],
+    [
+      "shop-auto-31",
+      1
+    ],
+    [
+      "shop-auto-32",
+      1
+    ],
+    [
+      "shop-auto-33",
+      1
+    ]
+  ],
+  "progress": {
+    "curated_completed": 19,
+    "self_directed_round": 123,
+    "lane_b_self_directed_round": 20
+  },
+  "latest_rounds": [
+    {
+      "file": "drain_20261225_153326.json",
+      "stop_reason": "dirty_worktree_cooldown",
+      "finished_utc": "2026-12-25T14:33:26Z",
+      "results": 1
+    },
+    {
+      "file": "drain_20261225_153315.json",
+      "stop_reason": "dirty_worktree_cooldown",
+      "finished_utc": "2026-12-25T14:33:16Z",
+      "results": 1
+    }
+  ]
+}
