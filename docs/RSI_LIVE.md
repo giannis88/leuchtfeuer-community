@@ -1,30 +1,30 @@
 # RSI Live Digest
 
-Stand (UTC): `2026-12-25T14:49:45Z` — automatisch aus der lokalen Drain-Telemetrie erzeugt.
+Stand (UTC): `2026-12-26T08:00:01Z` — automatisch aus der lokalen Drain-Telemetrie erzeugt.
 
 ## Fortschritt
 - **19** kuratierte Aufgaben abgeschlossen
-- **123** selbstgesteuerte RSI-Runden (Lane A) · **20** (Lane B)
-- Letzte **500** Runden: **114** adopted · **170** reverted · **216** rejected
-- Adoption Rate im Fenster: **22.8 %**
+- **126** selbstgesteuerte RSI-Runden (Lane A) · **27** (Lane B)
+- Letzte **500** Runden: **99** adopted · **213** reverted · **188** rejected
+- Adoption Rate im Fenster: **19.8 %**
 
 ## Zuletzt angenommene Verbesserungen
-- `shop-auto-29` (×1)
-- `shop-auto-30` (×1)
-- `shop-auto-31` (×1)
-- `shop-auto-32` (×1)
-- `shop-auto-33` (×1)
+- `shop-auto-46` (×1)
+- `shop-auto-47` (×1)
+- `shop-auto-49` (×1)
+- `shop-auto-50` (×1)
+- `shop-auto-51` (×1)
 
 ## Aktuelle Engpaesse (transparent)
-- `preflight_blocked`: 119 Versuche
-- `quota`: 90 Versuche
-- `ui:pre_send_ui`: 34 Versuche
-- `ui:post_send_timeout`: 23 Versuche
-- `verify`: 21 Versuche
+- `quota`: 110 Versuche
+- `preflight_blocked`: 101 Versuche
+- `verify`: 38 Versuche
+- `noop_turn`: 28 Versuche
+- `ui:post_send_timeout`: 26 Versuche
 
 ## Letzte Drain-Laeufe
-- `2026-12-25T14:33:26Z` · Stop: `dirty_worktree_cooldown` · Ergebnisse: 1
-- `2026-12-25T14:33:16Z` · Stop: `dirty_worktree_cooldown` · Ergebnisse: 1
+- `2026-12-26T07:58:32Z` · Stop: `quota_exhausted` · Ergebnisse: 1
+- `2026-12-26T07:53:44Z` · Stop: `NO_REAL_PROGRESS` · Ergebnisse: 1
 
 ## So hilfst du dem RSI-Loop
 - **Ideen & Wünsche** als GitHub-Issue einreichen — sie werden zu Aufgaben im Backlog.
